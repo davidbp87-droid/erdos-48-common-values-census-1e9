@@ -1,0 +1,1 @@
+verify.py PASS brute2000 negative-controls consistency ford-sigma {'distinct_phi': 496, 'distinct_sigma_le_D': 571, 'common_distinct': 291, 'pairs': 7144, 'a_with_common_phi': 1587, 'b_with_common_sigma_le_D': 911, 'sum_phi': 1216588, 'sum_sigma': 3291011}

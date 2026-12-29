@@ -1,0 +1,10 @@
+{
+ "problem": 48, "N": 1000000000, "sum_phi": 303963551173008414, "sum_sigma": 822467034112360628,
+ "max_sigma": 5079674880, "max_sigma_at": 994593600, "fnv1a64_records": "c6c9c7c127d93507",
+ "decades": [
+  {"D": 1000000, "distinct_phi": 163861, "distinct_sigma_le_D": 189511, "common_distinct": 86614, "pairs": 25539039, "a_with_common_phi": 826121, "b_with_common_sigma_le_D": 519581, "max_phi_multiplicity": 937, "max_phi_mult_value": 241920, "max_sigma_multiplicity_le_D": 563, "max_sigma_mult_value": 725760, "largest_common": 999960, "sum_phi": 303963552392, "sum_sigma": 822468118437},
+  {"D": 10000000, "distinct_phi": 1485793, "distinct_sigma_le_D": 1717659, "common_distinct": 768089, "pairs": 523862614, "a_with_common_phi": 8345984, "b_with_common_sigma_le_D": 5324481, "max_phi_multiplicity": 2844, "max_phi_mult_value": 2419200, "max_sigma_multiplicity_le_D": 1742, "max_sigma_mult_value": 7257600, "largest_common": 9999990, "sum_phi": 30396356427242, "sum_sigma": 82246711794796},
+  {"D": 100000000, "distinct_phi": 13663779, "distinct_sigma_le_D": 15784779, "common_distinct": 6922529, "pairs": 10709910196, "a_with_common_phi": 84211648, "b_with_common_sigma_le_D": 54226031, "max_phi_multiplicity": 9261, "max_phi_mult_value": 21772800, "max_sigma_multiplicity_le_D": 5980, "max_sigma_mult_value": 87091200, "largest_common": 99999846, "sum_phi": 3039635516365908, "sum_sigma": 8224670422194237},
+  {"D": 1000000000, "distinct_phi": 127008756, "distinct_sigma_le_D": 146622886, "common_distinct": 63270435, "pairs": 218455995614, "a_with_common_phi": 848899343, "b_with_common_sigma_le_D": 549974089, "max_phi_multiplicity": 30742, "max_phi_mult_value": 239500800, "max_sigma_multiplicity_le_D": 20571, "max_sigma_mult_value": 958003200, "largest_common": 999999936, "sum_phi": 303963551173008414, "sum_sigma": 822467034112360628}
+ ]
+}
